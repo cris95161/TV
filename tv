@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:0 tvg-logo="http://imgfz.com/i/5nV0XDS.png",Willax HD
-http://200.215.249.76:8000/play/a07q
+http://38.87.224.231:2220/play/a00d/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/HT1rWDc.png",Latina HD
 http://209.45.68.178:2220/play/a005/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/kvLWMO4.png",RPP HD
@@ -12,7 +12,7 @@ http://191.97.62.126:9000/play/a0ko/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8u3Hg7Z.png",Exitosa HD
 http://138.99.179.64:8000/play/a02g/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/uF6RDiL.png",TV PERU HD
-http://190.108.80.138:8000/play/a0kz/index.m3u8
+http://38.87.224.231:2220/play/a02h/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/fJyGulT.jpeg",Canal N
 http://190.108.93.156:1234/play/a1ga/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/WXfG4iu.png",Atv HD
@@ -69,6 +69,8 @@ https://srt01.logicahost.com.br/senal2/index.m3u8
 http://201.186.41.99:8001/play/a02o/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/862Aoyv.png",VClassic 1 Tv
 https://5eaccbab48461.streamlock.net:1936/8264/8264/playlist.m3u8
+#EXTINF:0 tvg-logo="http://imgfz.com/i/IKXt1xF.png",Retro Music
+https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/71QSC3J.jpeg",Retro Plus 1
 https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/EcsOj9a.png",Memorias Classic
@@ -97,8 +99,6 @@ http://45.172.92.111:8000/play/a03a/index.m3u8
 https://srt01.logicahost.com.br/senal3/index.m3u8?
 #EXTINF:0 tvg-logo="http://imgfz.com/i/tdgXiJ8.jpeg",ENT CLASICC
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 tvg-logo="http://imgfz.com/i/IKXt1xF.png",RetroX TV
-https://stream-retroxtv.site/w/QNibZ7nyJCWBSqNgme03EG4r.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/yiW0KSX.png",OLD Movies
 http://177.93.43.241:4567/play/oldmovies
 #EXTINF:0 tvg-logo="http://imgfz.com/i/b1DT5yq.png",MX Series
@@ -270,7 +270,7 @@ http://38.19.213.78:8000/play/a00a/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/ktaJjRp.jpeg",Bicolor +
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/bitel/bicolorfree_source/chunks.m3u8?
 #EXTINF:0 tvg-logo="http://imgfz.com/i/6HYiaOv.jpeg",ESPN Premium HD
-http://200.215.249.76:8000/play/a01f
+http://45.186.254.75:8000/play/a0a7/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/QUYib7y.png",ESPN HD
 http://190.108.93.180:8000/play/a03l/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/QUYib7y.png",ESPN 2 HD
