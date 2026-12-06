@@ -12,13 +12,13 @@ http://191.97.62.126:9000/play/a0ko/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8u3Hg7Z.png",Exitosa HD
 http://138.99.179.64:8000/play/a02g/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/uF6RDiL.png",TV PERU HD
-http://38.87.224.231:2220/play/a02h/index.m3u8
+http://190.108.91.64:8000/play/a0hl/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/fJyGulT.jpeg",Canal N HD
 http://190.108.93.156:1234/play/a1ga/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/WXfG4iu.png",Atv HD
 http://191.97.62.126:9000/play/a0l5/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Xd0wHUi.png",Distrito Comedia
-http://38.236.104.95:51002/play/a0al/index.m3u8
+http://177.234.218.66:8084/play/a07q/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/9Cx7Ihr.png",TELELIMA
 http://191.97.62.126:9000/play/a07j/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/1SZshUL.png",Pasiones HD
@@ -30,7 +30,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/2r0OX19.png",Imagen Tv
 https://igd-it-runtime.otteravision.com/igd/it/it_720.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/qXizuI1.png",Tlnovelas Mex HD
-http://45.228.234.9:8000/play/a044/index.m3u8
+http://177.234.218.66:8084/play/a07r/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Jp8RmY3.png",Tlnovelas LATAM
 http://181.78.49.179:8000/play/a08l
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Jp8RmY3.png",Tlnovelas USA
@@ -62,15 +62,13 @@ http://190.108.93.180:8000/play/a031/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/V0d45KF.jpeg",Mi Bella Genio 24/7
 https://jmp2.uk/plu-68ffc086a530e036bc8f0305.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/6EOSbZ4.png",Memorias Corazon
-http://190.60.39.221:8000/play/a021/index.m3u8
+http://181.79.84.78:9003/play/a002/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/71QSC3J.jpeg",Retro Plus 2
 https://srt01.logicahost.com.br/senal2/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/HRkivPM.png",OLD Music tv
 http://201.186.41.99:8001/play/a02o/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/862Aoyv.png",VClassic 1 Tv
 https://5eaccbab48461.streamlock.net:1936/8264/8264/playlist.m3u8
-#EXTINF:0 tvg-logo="http://imgfz.com/i/IKXt1xF.png",Retro Music
-https://vdochile.com:3864/stream/play.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/71QSC3J.jpeg",Retro Plus 1
 https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/EcsOj9a.png",Memorias Classic
@@ -78,13 +76,13 @@ http://181.118.156.46:8000/play/a069/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8RyLVMN.jpeg",ZCREO TV
 https://live-evg11.tv360.bitel.com.pe/bitel/ZCreotvSRT/chunks.m3u8?
 #EXTINF:0 tvg-logo="http://imgfz.com/i/eWwGMzr.jpeg",Contacto Latino
-http://190.60.39.221:8000/play/a023/index.m3u8
+http://38.210.105.10:8000/play/a0aq/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8EYXvTR.png",Karibeña HD
 http://191.97.62.126:9000/play/a0bz/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/YZ8SRn4.png",MEMORIAS SERIES
-http://190.60.39.221:8000/play/a025/index.m3u8
+http://181.79.84.78:9003/play/a003/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/2ST5HoZ.png",CLASSIC SERIES
-http://45.172.92.111:8000/play/a037/index.m3u8
+http://181.79.92.47:18000/play/a013/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/GyBWpLg.png",De Pelicula
 http://190.60.48.150:8000/play/depelicula/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/WoNlOz5.png",MEMORIAS FILM
@@ -94,7 +92,7 @@ http://167.250.133.214:8000/play/a02c
 #EXTINF:0 tvg-logo="http://imgfz.com/i/vkpPyDI.jpeg",REWIND
 http://181.225.96.100:8000/play/a01z/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/tdgXiJ8.jpeg",AVI REWIND
-http://45.172.92.111:8000/play/a03a/index.m3u8
+http://45.70.201.81:8000/play/a010/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/71QSC3J.jpeg",Retro Plus 3
 https://srt01.logicahost.com.br/senal3/index.m3u8?
 #EXTINF:0 tvg-logo="http://imgfz.com/i/tdgXiJ8.jpeg",ENT CLASICC
@@ -110,7 +108,7 @@ http://38.59.135.250:8001/play/a0ll/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",Azteca 7 HD (Mexico)
 http://201.174.175.3:8000/play/a0kl/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",ETC (Chile)
-http://45.4.1.130:8445/play/FTR54J/index.m3u8
+http://190.97.183.101:8028/play/a140/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/VDRoQE8.png",Adult Swim HD
 http://38.156.13.106:8888/play/a00h/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/oXnfujD.png",BITME
@@ -144,7 +142,7 @@ http://190.108.93.180:8000/play/a03x/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/ZhupvNC.png",HBO HD
 http://190.108.93.180:8000/play/a02z/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/xcGMpiE.png",HBO 2 HD
-http://181.78.82.130:8000/play/a0rf/index.m3u8
+http://190.115.12.197:8000/play/a00n/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/AeuZ4Eo.png",HBO Plus HD
 http://190.83.119.141:8000/play/a00o/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/S5nDrsX.png",HBO Pop HD
@@ -162,7 +160,7 @@ http://190.60.57.58:8000/play/a0uj/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/s4EFeud.png",Nitro Latino HD
 http://38.210.105.10:8000/play/a09k/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/7eUyIdD.png",Space HD
-http://190.108.93.180:8000/play/a05x/index.m3u8
+http://177.234.218.66:8084/play/a09e/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/d8htPNH.jpeg",Pluto Cine Premiere
 https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/LG3Dks5.jpeg",Pluto Cine Aventura
