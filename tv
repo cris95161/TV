@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:0 tvg-logo="http://imgfz.com/i/5nV0XDS.png",Willax HD
-http://181.224.255.210:8001/play/a0s7/index.m3u8
+http://38.56.111.14:8000/play/a040/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/HT1rWDc.png",Latina HD
 http://209.45.68.178:2220/play/a005/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/kvLWMO4.png",RPP HD
@@ -13,18 +13,18 @@ http://191.97.62.126:9000/play/a0ko/index.m3u8
 http://138.99.179.64:8000/play/a02g/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/uF6RDiL.png",TV PERU HD
 http://190.108.91.64:8000/play/a0hl/index.m3u8
-#EXTINF:0 tvg-logo="http://imgfz.com/i/fJyGulT.jpeg",Canal N HD
+#EXTINF:0 tvg-logo="http://imgfz.com/i/fJyGulT.jpeg",Canal N
 http://190.108.93.156:1234/play/a1ga/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/WXfG4iu.png",Atv HD
-http://191.97.62.126:9000/play/a0l5/index.m3u8
+http://38.56.111.14:8000/play/a03y/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Xd0wHUi.png",Distrito Comedia
 http://177.234.218.66:8084/play/a07q/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/9Cx7Ihr.png",TELELIMA
 http://191.97.62.126:9000/play/a07j/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/1SZshUL.png",Pasiones HD
-http://190.108.93.180:8000/play/a03c/index.m3u8
+http://181.224.200.5:2277/play/4324/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Mq94DyO.png",GLOBAL HD
-http://191.97.62.126:9000/play/a0l2/index.m3u8
+http://38.56.111.14:8000/play/a03x/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/oDFdiYJ.png",Las Estrellas
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/2r0OX19.png",Imagen Tv
@@ -77,8 +77,10 @@ http://181.118.156.46:8000/play/a069/index.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/ZCreotvSRT/chunks.m3u8?
 #EXTINF:0 tvg-logo="http://imgfz.com/i/eWwGMzr.jpeg",Contacto Latino
 http://38.210.105.10:8000/play/a0aq/index.m3u8
+#EXTINF:0 tvg-logo="http://imgfz.com/i/1b6PlOL.png",Vision Musica
+https://videoserver.tmcreativos.com:19360/visionmusica/visionmusica.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8EYXvTR.png",Karibeña HD
-http://191.97.62.126:9000/play/a0bz/index.m3u8
+http://38.56.111.14:8000/play/a042/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/YZ8SRn4.png",MEMORIAS SERIES
 http://181.79.84.78:9003/play/a003/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/2ST5HoZ.png",CLASSIC SERIES
@@ -104,9 +106,9 @@ http://45.169.148.10:8044/play/a00h/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/zWvQBEI.png",MEMORIAS TOONS
 http://181.225.96.98:8000/play/a026/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/7sVXfd0.png",Canal 5 HD (Mexico)
-http://38.59.135.250:8001/play/a0ll/index.m3u8
+http://190.61.101.11:7050/play/a098/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",Azteca 7 HD (Mexico)
-http://201.174.175.3:8000/play/a0kl/index.m3u8
+http://190.61.101.11:7050/play/a09b/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",ETC (Chile)
 http://190.97.183.101:8028/play/a140/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/VDRoQE8.png",Adult Swim HD
@@ -132,11 +134,11 @@ http://38.187.7.251:8000/play/a0a8/index.m3u8
 #EXTINF:0 tvg-logo="https://i.imgur.com/jwY2eKC.png",Cinecanal HD
 http://190.108.93.180:8000/play/a03y/index.m3u8
 #EXTINF:0 tvg-logo="https://i.imgur.com/3sy4F5Y.png",Cinemax HD
-http://200.50.155.180:8010/play/a0h0k/index.m3u8
+http://190.60.41.52:25000/play/a04w/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/MvXbfWF.png",Golden HD
 http://38.187.7.251:8000/play/a0as/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/W5lhYry.png",Golden Edge
-http://200.122.232.149:8000/play/a047/index.m3u8
+http://38.199.30.178:8000/play/a0i3/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Mt2TFar.png",TNT HD
 http://190.108.93.180:8000/play/a03x/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/ZhupvNC.png",HBO HD
@@ -144,11 +146,11 @@ http://190.108.93.180:8000/play/a02z/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/xcGMpiE.png",HBO 2 HD
 http://190.115.12.197:8000/play/a00n/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/AeuZ4Eo.png",HBO Plus HD
-http://190.83.119.141:8000/play/a00o/index.m3u8
+http://181.78.197.59:8000/play/a07f/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/S5nDrsX.png",HBO Pop HD
 http://190.60.57.58:8000/play/a0tp/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/WfHe89m.jpeg",Sony Movies HD
-http://191.97.62.126:9000/play/a0m3/index.m3u8
+http://38.56.111.14:8000/play/a045/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/DA4WQc5.png",Clover Channel
 http://177.234.218.66:8084/play/a01z/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8RyLVMN.jpeg",Creo Movie HD
@@ -204,7 +206,7 @@ http://38.210.105.10:8000/play/a0aw/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/gy1GYHc.png",TCM
 http://45.186.254.75:8000/play/a03k/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/veE2mBX.png",UNIVERSAL CINEMA HD
-http://190.83.119.141:8000/play/a05w/index.m3u8
+http://38.56.111.14:8000/play/a046/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/irB1wdS.png",Sony HD
 http://190.108.93.180:8000/play/a041/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/xcJuDLZ.png",AMC HD
@@ -278,13 +280,11 @@ http://190.108.93.180:8000/play/a032/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/QUYib7y.png",ESPN 4 HD
 http://190.108.93.180:8000/play/a046/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/QUYib7y.png",ESPN 5 HD
-http://190.108.93.180:8000/play/a02r/index.m3u8
+http://38.56.111.14:8000/play/a021/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/QUYib7y.png",ESPN 6 HD
 http://191.97.62.126:9000/play/a0dx/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/QUYib7y.png",ESPN 7 HD
 http://190.108.93.180:8000/play/a040/index.m3u8
-#EXTINF:0 tvg-logo="http://imgfz.com/i/1b6PlOL.png",Vision Musica
-https://videoserver.tmcreativos.com:19360/visionmusica/visionmusica.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/HRkivPM.png",Total Music
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/HRkivPM.png",FAST Music
