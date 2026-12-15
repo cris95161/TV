@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:0 tvg-logo="http://imgfz.com/i/5nV0XDS.png",Willax HD
-http://38.56.111.14:8000/play/a040/index.m3u8
+http://138.99.179.64:8000/play/a00k/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/HT1rWDc.png",Latina HD
 http://209.45.68.178:2220/play/a005/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/kvLWMO4.png",RPP HD
@@ -13,7 +13,7 @@ http://191.97.62.126:9000/play/a0ko/index.m3u8
 http://138.99.179.64:8000/play/a02g/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/uF6RDiL.png",TV PERU HD
 http://190.108.91.64:8000/play/a0hl/index.m3u8
-#EXTINF:0 tvg-logo="http://imgfz.com/i/fJyGulT.jpeg",Canal N
+#EXTINF:0 tvg-logo="http://imgfz.com/i/fJyGulT.jpeg",Canal N HD
 http://190.108.93.156:1234/play/a1ga/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/WXfG4iu.png",Atv HD
 http://38.56.111.14:8000/play/a03y/index.m3u8
@@ -106,9 +106,9 @@ http://45.169.148.10:8044/play/a00h/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/zWvQBEI.png",MEMORIAS TOONS
 http://181.225.96.98:8000/play/a026/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/7sVXfd0.png",Canal 5 HD (Mexico)
-http://190.61.101.11:7050/play/a098/index.m3u8
+http://38.59.135.250:8001/play/a0ll/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",Azteca 7 HD (Mexico)
-http://190.61.101.11:7050/play/a09b/index.m3u8
+http://38.58.66.239:8000/play/a0la/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",ETC (Chile)
 http://190.97.183.101:8028/play/a140/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/VDRoQE8.png",Adult Swim HD
