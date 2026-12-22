@@ -20,7 +20,7 @@ http://38.56.111.14:8000/play/a03y/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Xd0wHUi.png",Distrito Comedia
 http://45.5.57.58:8000/play/a085/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/9Cx7Ihr.png",TELELIMA
-http://191.97.62.126:9000/play/a07j/index.m3u8
+http://190.8.132.19:8000/play/a056/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/1SZshUL.png",Pasiones HD
 http://181.224.200.5:2277/play/4324/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Mq94DyO.png",GLOBAL HD
@@ -29,12 +29,10 @@ http://38.56.111.14:8000/play/a03x/index.m3u8
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/2r0OX19.png",Imagen Tv
 https://igd-it-runtime.otteravision.com/igd/it/it_720.m3u8
-#EXTINF:0 tvg-logo="http://imgfz.com/i/QmIMuoy.png",Televisa CR
-http://190.112.202.42:8000/play/a06g/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/qXizuI1.png",Tlnovelas Mex HD
-http://190.61.101.11:7050/play/a04h/index.m3u8
+http://190.97.187.228:8000/play/a07f
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Jp8RmY3.png",Tlnovelas LATAM
-http://181.78.49.179:8000/play/a08l
+http://38.19.108.112:8000/play/a038/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/Jp8RmY3.png",Tlnovelas USA
 http://181.78.49.179:8000/play/unitlnovelas
 #EXTINF:0 tvg-logo="http://imgfz.com/i/jmi7dJM.png",NOVA
@@ -54,7 +52,7 @@ https://jmp2.uk/stvp-ES1700003C6
 #EXTINF:0 tvg-logo="http://imgfz.com/i/IJS9peD.jpeg",Free TV ASIA
 https://jmp2.uk/rok-9b3f0b588b03c9126a053d3eebfc58db.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/90mknWO.png",Bonita TV
-http://177.93.43.241:4567/play/bonitatv
+http://190.117.20.34:8000/play/a0d6/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/3jkB51J.jpeg",Pasiones USA
 https://jmp2.uk/rok-db95a237643ea0eea113c6c024515df2.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/3Qselkd.png",TNT Novelas HD
@@ -108,9 +106,9 @@ http://45.169.148.10:8044/play/a00h/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/zWvQBEI.png",MEMORIAS TOONS
 http://181.225.96.98:8000/play/a026/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/7sVXfd0.png",Canal 5 HD (Mexico)
-http://38.59.135.250:8001/play/a0ll/index.m3u8
+http://186.33.1.71:8000/play/a03z/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",Azteca 7 HD (Mexico)
-http://38.58.66.239:8000/play/a0la/index.m3u8
+http://186.33.1.71:8000/play/a046/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/df8MZ4J.png",ETC (Chile)
 http://190.97.183.101:8028/play/a140/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/VDRoQE8.png",Adult Swim HD
