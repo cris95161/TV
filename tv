@@ -81,6 +81,8 @@ http://38.210.105.10:8000/play/a0aq/index.m3u8
 https://videoserver.tmcreativos.com:19360/visionmusica/visionmusica.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/8EYXvTR.png",Karibeña HD
 http://38.56.111.14:8000/play/a042/index.m3u8
+#EXTINF:0 tvg-logo="http://imgfz.com/i/2ST5HoZ.png",Retro Tv
+https://play.corporacionobiaga.pe/Caruso/tracks-v1a1/mono.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/YZ8SRn4.png",MEMORIAS SERIES
 http://181.79.84.78:9003/play/a003/index.m3u8
 #EXTINF:0 tvg-logo="http://imgfz.com/i/2ST5HoZ.png",CLASSIC SERIES
